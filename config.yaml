@@ -1,0 +1,40 @@
+# ============================================================
+#  config.yaml  —  HTML → Video Pipeline
+# ============================================================
+
+# ── Kích thước video ──────────────────────────────────────
+width:  1080   # TikTok / Reels / Shorts vertical
+height: 1920
+fps:    60     # 60 cho smooth, 30 để file nhỏ hơn
+
+# ── Scroll behavior ───────────────────────────────────────
+scroll_pause_top_ms:    1500   # dừng đầu trang trước khi scroll
+scroll_pause_bottom_ms: 2000   # dừng cuối trang
+scroll_duration_ms:     8000   # buffer tổng thời gian scroll
+media_wait_ms:          400    # chờ mỗi khi lazy-load ảnh
+
+# ── Spring physics (thay ease-out) ────────────────────────
+# stiffness: 0.04 = rất mềm/chậm  ~  0.15 = nhanh/cứng
+# damping:   0.6  = bouncy         ~  0.9  = over-damped
+spring_stiffness: 0.07
+spring_damping:   0.78
+
+# ── File paths ────────────────────────────────────────────
+html_file:  index.html
+output_dir: output
+
+# ── BGM (bình luận dòng này nếu không dùng) ───────────────
+# bgm_file:   assets/background.mp3
+# bgm_volume: 0.25    # 0.0 ~ 1.0
+
+# ── Watermark (bình luận nếu không dùng) ──────────────────
+# watermark_text: "© MyBrand 2025"
+
+# ── FFmpeg quality ────────────────────────────────────────
+# CRF: 18 = high quality (file lớn) | 23 = default | 28 = nhỏ
+quality_crf: 18
+# preset: ultrafast / fast / medium / slow / veryslow
+preset: medium
+
+# ── Retry khi lỗi ─────────────────────────────────────────
+max_retries: 3

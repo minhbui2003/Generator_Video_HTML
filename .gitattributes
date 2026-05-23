@@ -1,0 +1,27 @@
+# Normalize text files across platforms.
+* text=auto
+
+# Source and documentation.
+*.py text eol=lf
+*.md text eol=lf
+*.yaml text eol=lf
+*.yml text eol=lf
+*.html text eol=lf
+*.sh text eol=lf
+
+# Windows launchers.
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# Generated media and binary assets.
+*.mp4 binary
+*.webm binary
+*.mov binary
+*.mkv binary
+*.jpg binary
+*.jpeg binary
+*.png binary
+*.gif binary
+*.mp3 binary
+*.m4a binary
+*.wav binary
